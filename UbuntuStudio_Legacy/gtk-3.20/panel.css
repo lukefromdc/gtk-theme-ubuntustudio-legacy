@@ -252,7 +252,8 @@ button#showdesktop-button, button#clock-applet-button,  button#drive-button
 /*WnckPager in both gnome-panel and mate-panel*/
 
 wnck-pager,
-PanelApplet.wnck-applet .wnck-pager{
+PanelApplet.wnck-applet .wnck-pager,
+#wnck-pager-button{
 	background-image: linear-gradient(to bottom,
 									transparent,
 									shade(@theme_bg_color, 1.1) 5%,
@@ -264,12 +265,37 @@ PanelApplet.wnck-applet .wnck-pager{
 
 wnck-pager:selected,
 .wnck-pager:selected,
+#wnck-pager-button:selected,
 PanelApplet.wnck-applet .wnck-pager:selected{
 	background-image: linear-gradient(to bottom,
 									transparent,
 									@theme_selected_fg_color 5%,
 									@theme_selected_fg_color 95%,
 									transparent);
+}
+/* Pager in wayland (new)*/
+#wnck-pager-button label{
+	background-image: linear-gradient(to bottom,
+									shade(@theme_bg_color, 1.1),
+									shade(@theme_bg_color, 1.1));
+	color: transparent;
+	border-style: solid;
+	border-width: 1px;
+	border-color: rgba(.3, .3, .3, .3);
+	padding: 0px 14px 0px 14px;
+	margin: 1px 0px 1px 0px;
+}
+
+#wnck-pager-button:checked label {
+	background-image: linear-gradient(to bottom,
+									@theme_selected_fg_color,
+									@theme_selected_fg_color);
+	color: transparent;
+	border-style: solid;
+	border-width: 1px;
+	border-color: rgba(.3, .3, .3, .3);
+	padding: 0px 14px 0px 14px;
+	margin: 1px 0px 1px 0px;
 }
 
 na-tray-applet {
