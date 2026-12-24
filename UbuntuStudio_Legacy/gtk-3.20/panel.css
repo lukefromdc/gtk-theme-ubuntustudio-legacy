@@ -261,6 +261,7 @@ PanelApplet.wnck-applet .wnck-pager,
 									transparent);
     outline-offset: -1px;
 	outline-width: 2px;
+	padding: 0px;
 }
 
 wnck-pager:selected,
